@@ -7,10 +7,30 @@
   &nbsp;·&nbsp;
   <a href="mailto:jakub.piotrowski666@gmail.com">Email ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://lm-u-ml.vercel.app/">Live app ↗</a>
+  <a href="https://github.com/Piterovskyyy/lmuml-v2#see-it-in-action">LMuML v2 demo ↗</a>
 </p>
 
-I develop features at **Hypris** — Vue and Canvas interfaces, Node.js APIs, **BullMQ/Redis** jobs, **WebSockets**, collaborative editing and **AI/MCP** integrations. Outside work, I build with **React and TypeScript**.
+I develop features at **Hypris** — Vue and Canvas interfaces, Node.js APIs, **BullMQ/Redis** jobs, **WebSockets**, collaborative editing and **AI/MCP** integrations. Outside work, I build with **Java, Spring Boot, React and TypeScript**.
+
+## Selected work
+
+### [LMuML v2](https://github.com/Piterovskyyy/lmuml-v2)
+
+**In active development** · Java, Spring Boot, React, TypeScript, PostgreSQL and Redis
+
+I'm rebuilding a football prediction app whose first version was used by around 50 players. The new version already supports round-based predictions, player rankings, and a match centre with lineups, match events and statistics. It uses WebSocket notifications to refresh fixture data when results change.
+
+[Desktop and mobile demos](https://github.com/Piterovskyyy/lmuml-v2#see-it-in-action) · [Original live app (v1)](https://lm-u-ml.vercel.app/)
+
+### [Supervisor Selection System ↗](https://github.com/Piterovskyyy/supervisor-selection-system)
+
+**React / FastAPI / PostgreSQL** — Supervisor selection with role-based workflows, preference drafts, allocation rounds, PDF/XLSX reports and notifications.
+
+### [Free Events ↗](https://github.com/Piterovskyyy/free-events)
+
+**React / Spring Boot / MongoDB** — Event discovery, registrations, PDF/QR tickets, Firebase uploads and multipart APIs.
+
+[Also: Frontend Notifications ↗](https://github.com/Piterovskyyy/frontend-notifications) · React/Redux architecture, optimistic updates and cursor pagination with a mock API.
 
 ## Tech stack
 
@@ -64,22 +84,6 @@ I develop features at **Hypris** — Vue and Canvas interfaces, Node.js APIs, **
 **Testing & observability:** Vitest · Jest · Playwright · Sentry · Prometheus
 
 </details>
-
-## Selected work
-
-### [LM-U-Ml ↗](https://lm-u-ml.vercel.app/)
-
-**Live app · Active users** — Football predictions, live rankings and server-side scoring with React, Redux Toolkit and Firebase.
-
-### [Supervisor Selection System ↗](https://github.com/Piterovskyyy/supervisor-selection-system)
-
-**React / FastAPI / PostgreSQL** — Supervisor selection with role-based workflows, preference drafts, allocation rounds, PDF/XLSX reports and notifications.
-
-### [Free Events ↗](https://github.com/Piterovskyyy/free-events)
-
-**React / Spring Boot / MongoDB** — Event discovery, registrations, PDF/QR tickets, Firebase uploads and multipart APIs.
-
-[Also: Frontend Notifications ↗](https://github.com/Piterovskyyy/frontend-notifications) · React/Redux architecture, optimistic updates and cursor pagination with a mock API.
 
 ---
 
