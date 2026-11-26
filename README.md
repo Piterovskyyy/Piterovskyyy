@@ -7,6 +7,8 @@
   &nbsp;·&nbsp;
   <a href="mailto:jakub.piotrowski666@gmail.com">Email ↗</a>
   &nbsp;·&nbsp;
+  <a href="https://lm-u-ml.vercel.app/">Live app (v1) ↗</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Piterovskyyy/lmuml-v2#see-it-in-action">LMuML v2 demo ↗</a>
 </p>
 
@@ -18,9 +20,13 @@ I develop features at **Hypris** — Vue and Canvas interfaces, Node.js APIs, **
 
 **In active development** · Java, Spring Boot, React, TypeScript, PostgreSQL and Redis
 
-I'm rebuilding a football prediction app whose first version was used by around 50 players. The new version already supports round-based predictions, player rankings, and a match centre with lineups, match events and statistics. It uses WebSocket notifications to refresh fixture data when results change.
+The rebuild keeps React and moves the backend from Firebase to a Spring Boot API with PostgreSQL and Redis caching. It supports round-based predictions, player rankings, and a match centre with lineups, match events and statistics. WebSocket notifications refresh fixture data when results change.
 
-[Desktop and mobile demos](https://github.com/Piterovskyyy/lmuml-v2#see-it-in-action) · [Original live app (v1)](https://lm-u-ml.vercel.app/)
+[Desktop and mobile demos](https://github.com/Piterovskyyy/lmuml-v2#see-it-in-action)
+
+### [LMuML v1 ↗](https://lm-u-ml.vercel.app/)
+
+**Live app · Active users** — Football predictions, live rankings and server-side scoring with React, Redux Toolkit and Firebase. Around 50 players have used this version.
 
 ### [Supervisor Selection System ↗](https://github.com/Piterovskyyy/supervisor-selection-system)
 
